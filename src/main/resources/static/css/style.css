@@ -200,12 +200,12 @@ body {
     margin: 20px auto;   /* Separa el recuadro de los elementos de arriba/abajo y lo centra */
     max-width: 1200px;   /* Evita que se estire infinitamente en pantallas gigantes */
     width: 100%;
-    
+
     /* Opcional: Una leve sombra para darle profundidad como en la foto */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-    
+
     /* Asegura que las imágenes de fondo o elementos internos respeten las esquinas redondeadas */
-    overflow: hidden; 
+    overflow: hidden;
 }
 
 /* Ajuste para que la imagen no se desborde ni se deforme */

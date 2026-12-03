@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class OrderItemMapper {
 
-    public OrderItemDto toDto(OrderItem item) {
+    public static OrderItemDto toDto(OrderItem item) {
         return OrderItemDto.builder()
                 .id(item.getId())
                 .productId(item.getProduct().getId())

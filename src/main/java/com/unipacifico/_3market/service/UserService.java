@@ -60,4 +60,21 @@ public class UserService {
                     );
                 });
     }
+
+    public UserDto findByUsername(String username) {
+        return UserMapper.toDto(findEntityByUsername(username));
+    }
+
+    public User findEntityByUsername(String username) {
+        return userRepository.findByUsername(username)
+                .orElseThrow(() -> new RuntimeException("Usuario no encontrado: " + username));
+    }
+
+    public long countClients() {
+        return userRepository.findAll().stream()
+                .filter(u -> u.getRoles().stream()
+                        .anyMatch(r -> r.getName() == RoleType.ROLE_CLIENTE))
+                .count();
+    }
 }
+

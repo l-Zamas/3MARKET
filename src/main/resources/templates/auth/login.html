@@ -2,20 +2,17 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
   <th:block th:replace="~{fragments/nav :: head-includes}"/>
-  <link rel="stylesheet" th:href="@{/css/auth.css}"/>
   <title>Iniciar Sesión – 3Market</title>
 </head>
 <body class="auth-page">
 
-  
 <div class="auth-card">
-  
   <div class="row g-0 h-100">
 
     <!-- Lado izquierdo: Logo y confianza -->
     <div class="col-md-5 auth-left">
-      <div class="auth-logo-wrapper">
-        <img th:src="@{/images/logo_3market.png}" alt="3MARKET" class="auth-logo"/>
+      <div class="text-center" style="position:relative;z-index:1">
+        <img th:src="@{/images/logo_3market.png}" alt="3MARKET" width="400" height="400" class="auth-logo"/>
       </div>
 
       <div class="auth-trust-badges">
@@ -37,7 +34,7 @@
     <!-- Lado derecho: Formulario -->
     <div class="col-md-7 auth-right">
       <h2 class="auth-title">Iniciar sesión</h2>
-      <p class="auth-subtitle">Ingresa con tu cuenta de <span class="brand-highlight">3Market</span></p>
+      <p class="auth-subtitle">Ingresa con tu cuenta de <strong style="color:var(--blue)">3Market</strong></p>
 
       <div th:if="${param.error}" class="alert alert-danger py-2">
         <i class="bi bi-exclamation-triangle-fill me-2"></i>Usuario o contraseña incorrectos.
@@ -45,27 +42,27 @@
       <div th:if="${param.logout}" class="alert alert-success py-2">
         <i class="bi bi-check-circle-fill me-2"></i>Sesión cerrada correctamente.
       </div>
-      <div th:if="${param.success}" class="alert alert-success py-2">
-          <i class="bi bi-check-circle-fill me-2"></i>
-          <span th:text="${param.success}"></span>
-      </div>      
+      <div th:if="${success}" class="alert alert-success py-2" th:text="${success}"></div>
 
       <form th:action="@{/auth/login}" method="post">
         <div class="mb-3 form-field-icon">
           <i class="bi bi-person field-icon"></i>
           <input type="text" name="username" class="form-control"
-            placeholder="Correo electrónico o usuario" required autofocus/>
+                 placeholder="Correo electrónico o usuario" required autofocus/>
         </div>
         <div class="mb-1 form-field-icon">
           <i class="bi bi-lock field-icon"></i>
           <input type="password" name="password" id="loginPass" class="form-control"
-            placeholder="Contraseña" required/>
-          <button type="button" class="eye-toggle" onclick="togglePass('loginPass', this)">
+                 placeholder="Contraseña" required/>
+          <button type="button" class="eye-toggle"
+                  onclick="togglePass('loginPass', this)">
             <i class="bi bi-eye-slash"></i>
           </button>
         </div>
         <div class="text-end mb-3">
-          <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+          <a href="#" style="font-size:.82rem;color:var(--blue);text-decoration:none">
+            ¿Olvidaste tu contraseña?
+          </a>
         </div>
         <button type="submit" class="btn btn-auth-primary w-100">Iniciar sesión</button>
       </form>
@@ -74,18 +71,30 @@
 
       <a th:href="@{/auth/register}" class="btn btn-auth-secondary w-100">Registrarme</a>
 
-      <p class="auth-footer-text mt-3">
-        ¿Eres nuevo en <span class="brand-highlight">3Market</span>?
-        <a th:href="@{/auth/register}">Crea tu cuenta</a>
+      <p class="text-center mt-3 mb-0" style="font-size:.82rem;color:var(--text-muted)">
+        ¿Eres nuevo en <strong style="color:var(--blue)">3Market</strong>?
+        <a th:href="@{/auth/register}" style="color:var(--blue)">Crea tu cuenta</a>
         para poder facturar tus compras, o
-        <a th:href="@{/catalog}">ve directo al catálogo</a> a mirar productos.
+        <a th:href="@{/catalog}" style="color:var(--blue)">ve directo al catálogo</a> a mirar productos.
       </p>
-    </div>
 
+    </div>
   </div>
 </div>
 
 <th:block th:replace="~{fragments/nav :: scripts}"/>
-<script th:src="@{/js/auth.js}"></script>
+<script>
+  function togglePass(id, btn) {
+    const inp = document.getElementById(id);
+    const icon = btn.querySelector('i');
+    if (inp.type === 'password') {
+      inp.type = 'text';
+      icon.className = 'bi bi-eye';
+    } else {
+      inp.type = 'password';
+      icon.className = 'bi bi-eye-slash';
+    }
+  }
+</script>
 </body>
 </html>

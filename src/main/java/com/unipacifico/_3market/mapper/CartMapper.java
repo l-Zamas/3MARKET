@@ -14,11 +14,9 @@ import java.util.stream.Collectors;
 @RequiredArgsConstructor
 public class CartMapper {
 
-    private final CartItemMapper cartItemMapper;
-
-    public CartDto toDto(Cart cart) {
+    public static CartDto toDto(Cart cart) {
         List<CartItemDto> items = cart.getItems().stream()
-                .map(cartItemMapper::toDto)
+                .map(CartItemMapper::toDto)
                 .collect(Collectors.toList());
         return CartDto.builder()
                 .id(cart.getId())

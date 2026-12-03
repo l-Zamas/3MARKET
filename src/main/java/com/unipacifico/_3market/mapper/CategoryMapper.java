@@ -10,7 +10,7 @@ import java.util.stream.Collectors;
 @Component
 public class CategoryMapper {
 
-    public CategoryDto toDto(Category category) {
+    public static CategoryDto toDto(Category category) {
         return CategoryDto.builder()
                 .id(category.getId())
                 .name(category.getName())
@@ -19,11 +19,11 @@ public class CategoryMapper {
                 .build();
     }
 
-    public List<CategoryDto> toDtoList(List<Category> categories) {
-        return categories.stream().map(this::toDto).collect(Collectors.toList());
+    public static List<CategoryDto> toDtoList(List<Category> categories) {
+        return categories.stream().map(CategoryMapper::toDto).collect(Collectors.toList());
     }
 
-    public Category toEntity(CategoryDto dto) {
+    public static Category toEntity(CategoryDto dto) {
         return Category.builder()
                 .id(dto.getId())
                 .name(dto.getName())
