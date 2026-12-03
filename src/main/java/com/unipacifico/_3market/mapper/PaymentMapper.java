@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class PaymentMapper {
 
-    public PaymentDto toDto(Payment payment) {
+    public static PaymentDto toDto(Payment payment) {
         return PaymentDto.builder()
                 .id(payment.getId())
                 .amount(payment.getAmount())

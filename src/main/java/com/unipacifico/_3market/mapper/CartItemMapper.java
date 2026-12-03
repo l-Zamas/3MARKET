@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 @Component
 public class CartItemMapper {
 
-    public CartItemDto toDto(CartItem item) {
+    public static CartItemDto toDto(CartItem item) {
         Product product = item.getProduct();
         return CartItemDto.builder()
                 .id(item.getId())

@@ -13,10 +13,7 @@ import java.util.stream.Collectors;
 @RequiredArgsConstructor
 public class OrderMapper {
 
-    private final OrderItemMapper orderItemMapper;
-    private final PaymentMapper paymentMapper;
-
-    public OrderDto toDto(Order order) {
+    public static OrderDto toDto(Order order) {
         User user = order.getUser();
         return OrderDto.builder()
                 .id(order.getId())
@@ -27,12 +24,12 @@ public class OrderMapper {
                 .total(order.getTotal())
                 .createdAt(order.getCreatedAt())
                 .updatedAt(order.getUpdatedAt())
-                .items(order.getItems().stream().map(orderItemMapper::toDto).collect(Collectors.toList()))
-                .payment(order.getPayment() != null ? paymentMapper.toDto(order.getPayment()) : null)
+                .items(order.getItems().stream().map(OrderItemMapper::toDto).collect(Collectors.toList()))
+                .payment(order.getPayment() != null ? PaymentMapper.toDto(order.getPayment()) : null)
                 .build();
     }
 
-    public List<OrderDto> toDtoList(List<Order> orders) {
-        return orders.stream().map(this::toDto).collect(Collectors.toList());
+    public static List<OrderDto> toDtoList(List<Order> orders) {
+        return orders.stream().map(OrderMapper::toDto).collect(Collectors.toList());
     }
 }
