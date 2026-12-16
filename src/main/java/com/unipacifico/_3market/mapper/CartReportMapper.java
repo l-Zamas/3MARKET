@@ -21,7 +21,7 @@ public class CartReportMapper {
     private static final DateTimeFormatter TICKET_FORMATTER = DateTimeFormatter.ofPattern("yyyyMMddHHmmss");
 
     public static CartReportDto toReportDto(Cart cart, BigDecimal subtotal, CustomUserDetails comprador,
-                                     Coupon coupon, BigDecimal descuento) {
+            Coupon coupon, BigDecimal descuento) {
         List<CartItemReportDto> filas = new ArrayList<>();
 
         int numero = 1;

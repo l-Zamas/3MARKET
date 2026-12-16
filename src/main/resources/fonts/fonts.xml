@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fontFamilies xmlns="http://jasperreports.sourceforge.net/fonts"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://jasperreports.sourceforge.net/fonts http://jasperreports.sourceforge.net/xsd/fonts.xsd">
+    <fontFamily name="Anton">
+        <normal>fonts/Anton-Regular.ttf</normal>
+        <bold>fonts/Anton-Regular.ttf</bold>
+        <italic>fonts/Anton-Regular.ttf</italic>
+        <boldItalic>fonts/Anton-Regular.ttf</boldItalic>
+        <pdfEncoding>Identity-H</pdfEncoding>
+        <pdfEmbedded>true</pdfEmbedded>
+        <exportFonts>
+            <export key="net.sf.jasperreports.html">'Anton', sans-serif</export>
+        </exportFonts>
+    </fontFamily>
+</fontFamilies>

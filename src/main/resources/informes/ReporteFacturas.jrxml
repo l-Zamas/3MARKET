@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReporteFactrua" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e11c78f5-60f9-4f48-8fe8-7298ea982a9e">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<subDataset name="Empty Dataset1" uuid="634050f4-884d-4945-8d44-98a8c261f2d1">
+		<field name="Id_producto" class="java.lang.String"/>
+		<field name="cantidad_producto" class="java.lang.String"/>
+		<field name="precio_producto" class="java.lang.String"/>
+		<field name="total_producto" class="java.lang.String"/>
+		<field name="producto" class="java.lang.String"/>
+	</subDataset>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="135" splitType="Stretch">
+			<image>
+				<reportElement x="25" y="0" width="130" height="109" uuid="e7e1df66-7b9c-4c5d-a7bd-178c06437194"/>
+				<imageExpression><![CDATA["D:\Downloads\Logo 3 market.png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="140" y="30" width="200" height="50" forecolor="#000066" uuid="be595cdc-2725-454d-a19f-351c98dee681"/>
+				<box>
+					<pen lineColor="rgba(0, 0, 102, 0.0)"/>
+				</box>
+				<textElement textAlignment="Center">
+					<font fontName="Arial Black" size="29"/>
+				</textElement>
+				<text><![CDATA[3MARKET]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="150" y="60" width="180" height="20" forecolor="#000066" uuid="fb5d8a5e-339d-475e-b246-61a1f1733998"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Copperplate Gothic Bold" size="7"/>
+				</textElement>
+				<text><![CDATA[SU TIENDA VIRTUAL, SIEMPRE CONTIGO]]></text>
+			</staticText>
+			<line>
+				<reportElement x="160" y="80" width="80" height="1" forecolor="#00FF99" uuid="ff4a6859-4843-45eb-a09e-e5ab9a1d52f5"/>
+			</line>
+			<staticText>
+				<reportElement x="387" y="0" width="170" height="40" forecolor="#000066" uuid="bd9a3e81-3a73-4c9a-8c14-c3da2f991d03"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial Black" size="19"/>
+				</textElement>
+				<text><![CDATA[FACTURA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="412" y="20" width="120" height="30" forecolor="#047DE0" uuid="f33c5ecc-9aac-4d26-8a14-fc398cf9af89"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<text><![CDATA[DE VENTA]]></text>
+			</staticText>
+			<line>
+				<reportElement x="510" y="30" width="20" height="1" forecolor="#00FF99" uuid="5e62f29e-67d4-442b-91d6-4380052ba79c"/>
+			</line>
+			<rectangle radius="8">
+				<reportElement x="390" y="33" width="165" height="95" forecolor="rgba(0, 0, 0, 0.6)" uuid="992d644b-f17a-4c8b-a834-4d947356f332"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineColor="rgba(0, 0, 0, 0.3254902)"/>
+				</graphicElement>
+			</rectangle>
+			<image>
+				<reportElement x="398" y="43" width="20" height="20" uuid="c16425c9-b8ed-4e69-831e-b3443f407065"/>
+				<imageExpression><![CDATA["D:\Downloads\factura (1).png"]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement x="428" y="55" width="114" height="20" forecolor="#000066" uuid="bd132042-8db7-4543-9de7-6fdf210451d2"/>
+				<textElement>
+					<font fontName="Arial Black"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{numeroFactura}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="416" y="30" width="20" height="1" forecolor="#00FF99" uuid="284e4fb5-7f68-424b-bc9f-2686c99a1f7d"/>
+			</line>
+			<staticText>
+				<reportElement x="428" y="43" width="70" height="12" uuid="7aea51f8-a0c8-45eb-b6c8-1a10e491a68e"/>
+				<textElement>
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[N° de Factura]]></text>
+			</staticText>
+			<image>
+				<reportElement x="398" y="83" width="20" height="18" uuid="f24140e5-3ecf-4023-94d0-a707b74a7367"/>
+				<imageExpression><![CDATA["D:\Downloads\calendario (2).png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="428" y="83" width="90" height="12" uuid="e5307a0f-eab7-4de2-98f1-4dc747122688"/>
+				<textElement>
+					<font size="9"/>
+				</textElement>
+				<text><![CDATA[Fecha de Emisión]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="428" y="93" width="114" height="20" forecolor="#000066" uuid="8226bd9a-5931-47d2-9c33-8ca983f45138"/>
+				<textElement>
+					<font fontName="Arial Black"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{FechaEmisión}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="168" splitType="Stretch">
+			<rectangle radius="8">
+				<reportElement x="0" y="30" width="553" height="117" forecolor="rgba(0, 0, 0, 0.6)" uuid="1cc4c5e7-ee1d-48ff-8e25-f4ff68385017"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineColor="rgba(0, 0, 0, 0.3254902)"/>
+				</graphicElement>
+			</rectangle>
+			<textField>
+				<reportElement x="150" y="57" width="370" height="15" uuid="1f78af82-6851-4b36-bf94-a1f44645142a"/>
+				<textFieldExpression><![CDATA[$F{identificacion}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="150" y="100" width="368" height="16" uuid="5708fd2b-2428-4925-bcff-ffe37e16663c"/>
+				<textFieldExpression><![CDATA[$F{telefono}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="60" y="2" width="140" height="20" forecolor="#047DE0" uuid="581e7bae-7b3f-4b78-a2ec-2f2fd6a67c6d"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<text><![CDATA[DATOS DEL CLIENTE]]></text>
+			</staticText>
+			<image>
+				<reportElement x="30" y="-5" width="30" height="35" uuid="19c06af2-8350-4c3d-88b9-91cf413af0f5"/>
+				<imageExpression><![CDATA["D:\Downloads\usuario (2).png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="20" y="40" width="120" height="12" uuid="5a4c4978-1af2-444e-99df-43ee12753e2c"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nombre / Razón Social:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="60" width="120" height="12" uuid="31681a05-c175-4bda-b89b-fd772ab88c3d"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[C.C / NIT:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="80" width="120" height="12" uuid="5fb6542f-301c-49b0-98de-4a188a95d390"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Dirección:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="100" width="120" height="12" uuid="8a380965-1110-4dac-be29-6d243a53f9d9"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Teléfono:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="20" y="120" width="120" height="12" uuid="a37bd25b-c612-42c7-88bb-592d781e90f4"/>
+				<textElement>
+					<font size="9" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="151" y="76" width="368" height="20" uuid="dfe7dd44-1fd7-4168-8768-18d50925cc26"/>
+				<textFieldExpression><![CDATA[$F{direccion}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="150" y="120" width="368" height="20" uuid="6dadff08-bf32-41b0-88cd-a219454ec2b7"/>
+				<textFieldExpression><![CDATA[$F{email}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="150" y="36" width="370" height="16" uuid="a560369e-2da6-48ed-8f58-be643bae1ac7"/>
+				<textFieldExpression><![CDATA[$F{cliente}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="104" splitType="Stretch">
+			<componentElement>
+				<reportElement mode="Transparent" x="0" y="0" width="560" height="110" uuid="c5bfb9bd-0ce3-4dbb-8e42-23b3f7750497">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+					<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+					<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+					<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+				</reportElement>
+				<jr:table xmlns:jr="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="Empty Dataset1" uuid="aa132115-ed7f-4a0b-89c1-e2350f29c08a">
+						<connectionExpression><![CDATA[$P{REPORT_CONNECTION}]]></connectionExpression>
+					</datasetRun>
+					<jr:column width="90" uuid="7ee41950-3771-4978-8d41-b54bfac7608d">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="90" height="30" forecolor="#FFFFFF" backcolor="#010136" uuid="0ed0af56-66f3-4c73-897d-4d901203ad9f"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="18"/>
+								</textElement>
+								<text><![CDATA[#]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="90" height="30" uuid="e046d4dd-1b7f-4743-a84a-38d5bb046397"/>
+								<box>
+									<pen lineColor="#EBEBEB"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textFieldExpression><![CDATA[$F{Id_producto}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="190" uuid="f65119e3-4066-4d52-9d26-00df301e095e">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="190" height="30" forecolor="#FFFFFF" backcolor="#010136" uuid="747c3ad4-2472-4307-a214-c6624e091e28"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="13" isBold="true"/>
+								</textElement>
+								<text><![CDATA[PRODUCTO]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="190" height="30" uuid="728420bf-2339-45a6-8ff2-36300cb5838a"/>
+								<box>
+									<pen lineColor="#EBEBEB"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textElement>
+									<font size="9"/>
+								</textElement>
+								<textFieldExpression><![CDATA[$F{producto}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="80" uuid="2345e045-93f1-4a12-9565-58c905778f7c">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="80" height="30" forecolor="#FFFFFF" backcolor="#010136" uuid="e74cbd95-e65c-46e3-9a00-4276cc10adee"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="13" isBold="true"/>
+								</textElement>
+								<text><![CDATA[CANT.]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="80" height="30" uuid="7ea0417d-f0c1-4757-a66f-a4feb4bb9f5c"/>
+								<box>
+									<pen lineColor="#EBEBEB"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textFieldExpression><![CDATA[$F{cantidad_producto}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="90" uuid="cfc18d6c-c360-48f6-9041-b36c45227a92">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="90" height="30" forecolor="#FFFFFF" backcolor="#010136" uuid="23476045-62e6-4b99-84a0-b48e547bcd7b"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="13" isBold="true"/>
+								</textElement>
+								<text><![CDATA[PRECIO]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="90" height="30" uuid="3f43cb71-31ef-4103-9541-1189673fa1fc"/>
+								<box>
+									<pen lineColor="#EBEBEB"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textFieldExpression><![CDATA[$F{precio_producto}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+					<jr:column width="109" uuid="d4ae0b3c-d687-48d1-a962-dc361904be17">
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+						<jr:columnHeader style="Table_CH" height="30" rowSpan="1">
+							<staticText>
+								<reportElement mode="Opaque" x="0" y="0" width="109" height="30" forecolor="#FFFFFF" backcolor="#010136" uuid="5ae0547f-f8e9-4907-86b9-25a4cb0f52a7"/>
+								<textElement textAlignment="Center" verticalAlignment="Middle">
+									<font size="13" isBold="true"/>
+								</textElement>
+								<text><![CDATA[TOTAL]]></text>
+							</staticText>
+						</jr:columnHeader>
+						<jr:detailCell style="Table_TD" height="30">
+							<textField>
+								<reportElement x="0" y="0" width="109" height="30" uuid="5acd485e-e4af-4d86-9d33-c67b5489c763"/>
+								<box>
+									<pen lineColor="#EBEBEB"/>
+									<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+									<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+								</box>
+								<textFieldExpression><![CDATA[$F{total_producto}]]></textFieldExpression>
+							</textField>
+						</jr:detailCell>
+					</jr:column>
+				</jr:table>
+			</componentElement>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="530" splitType="Stretch"/>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="140" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="100" width="595" height="20" backcolor="#010136" uuid="1464224c-da86-4f85-ba89-f9d2fc2941fb"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="220" y="100" width="147" height="22" forecolor="#FFFFFF" uuid="fbb323e7-dde7-44a6-a94e-512f3a27551f"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[® 3MARKET]]></text>
+			</staticText>
+			<rectangle radius="8">
+				<reportElement x="329" y="40" width="231" height="52" forecolor="rgba(0, 0, 0, 0.6)" backcolor="#FCFCFC" uuid="a4b25961-c6cc-43d9-a330-583549dfef93"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineColor="rgba(0, 0, 0, 0.3254902)"/>
+				</graphicElement>
+			</rectangle>
+			<rectangle radius="8">
+				<reportElement x="329" y="12" width="231" height="37" forecolor="rgba(0, 0, 0, 0.6)" backcolor="#010136" uuid="2a4e6a6c-ddf2-4122-a1bb-ce8e4ef9fb3b"/>
+				<graphicElement>
+					<pen lineWidth="1.0" lineColor="rgba(0, 0, 0, 0.3254902)"/>
+				</graphicElement>
+			</rectangle>
+			<staticText>
+				<reportElement x="390" y="20" width="120" height="20" forecolor="#FFFFFF" uuid="ee7967ad-8874-4fcb-8880-0868f65fd263"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial Black" size="11"/>
+				</textElement>
+				<text><![CDATA[TOTAL A PAGAR:]]></text>
+			</staticText>
+			<textField>
+				<reportElement mode="Opaque" x="367" y="58" width="152" height="20" uuid="1237d4af-9bcc-421a-9679-b4f2749756be"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{total_a_pagar}]]></textFieldExpression>
+			</textField>
+		</band>
+	</summary>
+</jasperReport>
